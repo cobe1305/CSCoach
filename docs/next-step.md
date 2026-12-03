@@ -1,5 +1,68 @@
 # Next steps
 
+## Current direction
+
+As of December 3, 2026, establish the product baseline in [spec.md](../spec.md)
+and follow [AGENTS.md](../AGENTS.md). The earlier design-first and player-profile
+milestones are superseded. The current application has not yet been verified
+against the agreed specification.
+
+The sequence below organizes the next work. It does not mark application features
+as implemented or authorize every backlog item at once. No dates are assigned.
+
+## Completed foundation
+
+- [x] Agree on the audience: individual competitive players and coordinated teams.
+- [x] Establish review coverage, judgment, context, evidence, counting, training,
+  reference, correction and completion rules across all four areas.
+- [x] Record the agreed requirements in `spec.md` and working rules in `AGENTS.md`.
+- [x] Perform an initial read-only utility assessment using a saved Mirage match.
+
+## Next assessment
+
+1. Map current behavior to specification requirement IDs. Record whether each is
+   met, partial, missing or unverified, with code and saved-output evidence.
+   Distinguish historical reports from current behavior.
+2. Begin with utility: inspect the saved round 2 opening Window smoke and round 4
+   held-utility fight against UTL-1 through UTL-4, CTX-1 through CTX-3 and FND-1.
+   These examples exercise positive feedback and possible missed opportunities.
+3. Establish which data and replay evidence are available, which need extraction
+   or analysis, and which are genuinely unavailable. Check effect attribution,
+   safe alternatives and player knowledge before assigning tactical verdicts.
+4. Extend the assessment to movement, aim and gamesense. Check coverage of team
+   coordination and relationships between categories, rather than assessing only
+   isolated mechanics.
+5. Define incident and opportunity counting rules for each finding type before
+   implementing counts. Establish how repeated or linked findings are deduplicated.
+
+## Implementation after assessment
+
+Choose a bounded gap from the assessment and connect its acceptance checks to
+specification IDs and real-match examples. Implement and verify that slice before
+expanding scope. A complete review must meet DONE-1 through DONE-3; a partial
+feature must expose its incomplete coverage.
+
+Prioritize trustworthy findings and visible supporting gameplay together. The
+closing summary must list problems, distinct occurrence counts and targeted
+training without hiding the full analysis. Do not reduce the baseline to one
+practice focus or three findings.
+
+## Initial utility findings to verify
+
+- Held-grenade flags currently identify candidates, not proven missed opportunities.
+- Sequence-level effects do not reliably attribute every effect to one release.
+- Setup/release pictures do not establish later landing coverage or follow-up.
+- Missed-opportunity analysis is collapsed beneath the throw-comparison view.
+- Historical pro examples and photographed setups do not verify the current meta.
+
+## Deferred historical backlog
+
+The ideas below are retained for context, not an active delivery order or approved
+product requirements. Their previous single-action coaching, hidden-evidence and
+fixed-summary proposals must be reconsidered against `spec.md`. Design, profiles,
+landing separation, performance and progress work can be scoped when needed for
+an agreed milestone; they do not replace establishing the coaching baseline.
+
 Design and feature reference: [refrag.gg](https://refrag.gg). Their loop is
 **play → analyze → learn → practice → play again**, with one short piece of advice
 per match and a "next steps" card (watch, train, test it in a match).

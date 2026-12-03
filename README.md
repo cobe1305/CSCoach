@@ -1,5 +1,9 @@
 # CS2 Narrative
 
+Project baseline: [product specification](spec.md), [agent working rules](AGENTS.md)
+and [next steps](docs/next-step.md). The specification defines the agreed target;
+the feature descriptions below describe the existing application.
+
 Turns a CS2 demo into a coaching review for one player: match stats, key moments,
 utility and aim feedback, practice goals, and optional AI-written round stories and
 match reviews. Every claim links back to the demo events it came from.
