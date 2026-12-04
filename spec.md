@@ -1,6 +1,7 @@
 # CS2 Narrative product specification
 
-Agreed baseline, December 3, 2026. This document defines required product behavior;
+Coaching baseline agreed December 3, 2026; delivery direction updated December 4,
+2026. This document defines required product behavior;
 it does not claim that the existing application already meets these requirements.
 `AGENTS.md` governs project work. `docs/next-step.md` tracks delivery and gaps.
 
@@ -15,6 +16,36 @@ coordination, including cases where good individual execution has poor follow-up
 The baseline is a thorough, understandable match review. It is not limited to
 one practice recommendation or three findings. Existing feature limits do not
 define the product requirements.
+
+## Desktop delivery, accounts and performance
+
+**APP-1:** The primary product is a desktop application. Routine launch, demo
+loading, analysis, review viewing and reopening results must work through the
+interface without command-line commands, with actionable setup and failure guidance.
+
+**APP-2:** Initially support the owner and two friends using independent desktop
+installations on their own computers, without depending on the owner's machine.
+Processing and gameplay capture run locally; match data and reviews remain local
+initially. Supported operating systems and packaging technology remain open.
+
+**WEB-1:** The browser website provides a landing page, sign-up/sign-in and a small
+personal account hub containing the desktop download and account settings.
+Browser reviews, training dashboards and online match synchronization are deferred.
+
+**AUTH-1:** Desktop use requires sign-in with the same account created on the
+website. Both surfaces share account identity. Authentication provider, session
+handling and account-setting details remain to be selected. Accounts do not imply
+cloud storage of match data.
+
+**PERF-1:** Reduce processing time and time to the first useful result. The user
+reports roughly 30 minutes for all features, which is not an acceptable target
+experience. Measure representative workflows and stage timings before agreeing
+numerical targets. Distinguish fresh runs from reused results and preserve coaching
+integrity and required evidence when improving speed.
+
+**PERF-2:** Long-running work shows its current stage, meaningful progress and
+elapsed time. Completed results remain accessible without unnecessary reprocessing.
+Progress indicators alone do not satisfy PERF-1.
 
 ## Review coverage
 
@@ -200,9 +231,14 @@ Use saved real-match examples to demonstrate behavior and disclose remaining gap
 
 ## Scope boundaries
 
-The current application is local and single-user. Serving both individuals and
-teams defines coaching coverage; it does not by itself require accounts, team
-workspaces or hosting. Palette choices, profiles, mobile or desktop applications,
-public launch, monetization and deployment are separate planning decisions.
-No calendar commitments, fixed layout or technical architecture are established
-by this specification.
+The current implementation is local and single-user. APP-1 through AUTH-1 define
+the delivery target, not implemented capabilities. Immediate priorities are
+codebase organization, convenient desktop use, faster processing and independent
+use by the owner and two friends with shared website/desktop authentication.
+The coaching requirements remain the product target throughout this work.
+
+Serving individuals and teams defines coaching coverage, not team workspaces.
+The initial website is an account and download hub. Online match storage, synced
+reviews, browser coaching, expanded profiles, mobile apps, broader public launch
+and monetization are deferred. No calendar commitments, fixed visual design,
+hosting provider or technical architecture are established.
